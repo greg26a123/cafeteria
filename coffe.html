@@ -1,0 +1,95 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>index</title>
+<script type="text/javascript">
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+</script>
+<style type="text/css">
+body {
+	background-image: url(imagenes/coffeetile.jpg);
+}
+body,td,th {
+	font-size: 12px;
+	color: #FFFFFF;
+}
+h1 {
+	font-size: 36px;
+	color: #AA6713;
+}
+h2 {
+	font-size: 24px;
+	color: #E79922;
+}
+h3 {
+	font-size: 12px;
+	color: #FEE6C0;
+}
+</style>
+</head>
+    <center> 
+<body onLoad="MM_preloadImages('imagenes/home_on.png','imagenes/coffee_on.png','imagenes/about_on.png')"><table width="1200" border="0">
+  <tbody>
+    <tr>
+      <td colspan="5"><img src="imagenes/header.jpg" width="1200" height="100" alt=""/></td>
+    </tr>
+    <tr>
+      <td width="119"><a href="index.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image3','','imagenes/home_on.png',1)"><img src="imagenes/home_off.png" alt="" width="116" height="50" id="Image3"></a></td>
+      <td width="137"><a href="coffe.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image4','','imagenes/coffee_on.png',1)"><img src="imagenes/coffee_off.png" alt="" width="134" height="50" id="Image4"></a></td>
+      <td width="130"><a href="about.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image5','','imagenes/about_on.png',1)"><img src="imagenes/about_off.png" alt="" width="127" height="50" id="Image5"></a></td>
+      <td width="372">&nbsp;</td>
+      <td width="426">&nbsp;</td>
+    </tr>
+    <tr>
+      <td colspan="5"><img src="imagenes/coffee_harvest.jpg" width="1200" height="400" alt=""/></td>
+    </tr>
+  </tbody>
+</table>
+<h1>
+  Cafetería Monte Alto </h1>
+<table width="1200" border="0">
+  <tbody>
+    <tr>
+      <td width="200"><img src="imagenes/coffebeans.png" width="200" height="200" alt=""/></td>
+      <td width="390"><h2>Del campo a la mesa</h2>
+      <h3>Granos de cafe puro cultivado y cosechado a mano por artesanos locales de la zona de Calí, Colomnia. Bajo un proceso que suigue más de 170 años de tradición</h3></td>
+      <td width="200"><img src="imagenes/cake.png" width="200" height="200" alt=""/></td>
+      <td width="392"><h2>Postres</h2>
+      <h3>Acompañamientos que harán degustar el cafe como una experiencia única, con un equipo de repostería galardonado a nivel mundial. </h3></td>
+    </tr>
+    <tr>
+      <td><img src="imagenes/latte.png" width="200" height="200" alt=""/></td>
+      <td><h2>Nuestros productos</h2>
+      <h3>Más de 30 variedades distintas de cafe en 85 presentaciones diferentes. Un prensado Francés de talla internacional</h3></td>
+      <td><img src="imagenes/events.png" width="200" height="200" alt=""/></td>
+      <td><h2>Sucursales</h2>
+      <h3>Un espacio para ti y para toda tu familia. </h3></td>
+    </tr>
+  </tbody>
+</table>
+<p><img src="imagenes/footer.png" width="1200" height="157" alt=""/></p>
+<p>&nbsp;</p>
+</body>
+        </center>
+</html>
